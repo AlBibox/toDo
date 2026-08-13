@@ -10,7 +10,7 @@ const ToDoItems = (title, description, deadline, priority, notes) => {
 
 const Storage = (() => {
     const view = () =>{
-        return JSON.parse(localStorage.getItem('data'));
+        return JSON.parse(localStorage.getItem('data')) || [];
     };
 
 
